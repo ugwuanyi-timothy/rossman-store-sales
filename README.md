@@ -65,13 +65,13 @@ The images folder contains selected visualizations from the project, including e
 
 rossmann-store-sales/
 │
-├── notebooks/
-│ └── rossmann\_store\_sales.ipynb
+├── Notebook/
+│ └── rossman-store-sales.ipynb
 │
-├── images/
-│ ├── rossmann\_eda\_dashboard.png
-│ ├── feature\_importance.png
-│ ├── shap\_summary.png
+├── Images/
+│ ├── rossmann_eda_dashboard.png
+│ ├── feature_importance.png
+│ ├── shap_summary.png
 │ └── kaggle-result.png
 │
 └── README.md
