@@ -63,6 +63,8 @@ The images folder contains selected visualizations from the project, including e
 
 ### Project Structure
 
+```text
+
 rossmann-store-sales/
 │
 ├── Notebook/
@@ -75,6 +77,8 @@ rossmann-store-sales/
 │ └── kaggle-result.png
 │
 └── README.md
+
+```
 
 ### Technologies Used
 
